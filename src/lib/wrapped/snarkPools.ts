@@ -13,80 +13,84 @@ export function fillTemplate(template: string, vars: TemplateVars): string {
 }
 
 const INTRO_EMPTY = [
-  "No shots recorded this year. Kettle cooled. Hopper full. Year empty.",
-  "Nothing saved for {{year}}. Either you brewed off the books or you never wrote it down. Pick one.",
-  "Empty tally. The puck is bored. We're filing this under 'choices were made'.",
-  "Not one saved pull. Bold year for a machine whose whole job is remembering what you did.",
-  "No data, no roast. Pull once, save once. We'll wait.",
-  "{{year}} on file: zero pulls. The wrap is a mirror. Uncomfortable mirror.",
-  "The logbook stayed closed. The grinder didn't get the memo. We're all improvising.",
-  "No saved shots for {{year}}. Either stealth mode or the export cable is still in the junk drawer.",
-  "Year {{year}}: tumbleweeds where crema should be. Dramatic. Unhelpful.",
+  "No shots recorded this year. Kettle cooled. Hopper full. Year empty. Dignity questionable.",
+  "Nothing saved for {{year}}. Either you brewed off the books or you forgot the save button exists. Either's embarrassing.",
+  "Empty tally. The puck is bored and judging you. We're filing this under 'choices were made'.",
+  "Not one saved pull. Bold year for a machine whose entire job is remembering what you did.",
+  "No data, no roast. Pull once, save once. Show up for the hobby you paid for.",
+  "{{year}} on file: zero pulls. The wrap is a mirror. An uncomfortable, slightly steam-fogged mirror.",
+  "The logbook stayed closed. The grinder didn't get the memo. We're all improvising down here.",
+  "No saved shots for {{year}}. Either stealth mode or the export cable's still in the junk drawer with last year's excuses.",
+  "Year {{year}}: tumbleweeds where crema should be. Dramatic. Unhelpful. Weirdly expensive.",
   "Nothing to chart. Nothing to roast. Statistically peaceful. Emotionally suspicious.",
 ];
 
 /** Exactly one shot in the year */
 const INTRO_SINGLE_SHOT = [
-  "One pull in {{year}}. One mark in the notebook. Big mood for averages.",
-  "{{year}}: exactly one saved shot. Statistically useless. Emotionally loud.",
-  "Single entry. One line on the tasting sheet and a lot of blank space judging you.",
-  "One shot on the books. One bean doesn't tell the harvest story. You tried anyway.",
-  "The ledger shows one pull in {{year}}. Call it a pilot episode nobody ordered a season of.",
-  "One saved pull in {{year}}. The histogram is a dot. The vibe is still loud.",
-  "Solo shot in {{year}}. Sample size one. Confidence interval: chaos.",
-  "{{year}} logged a single pull. Either peak minimalism or the Wi-Fi died mid-year.",
-  "One entry for {{year}}. The year-end party is just you and the puck making eye contact.",
+  "One pull in {{year}}. One. That's not a hobby, that's a hostage situation.",
+  "{{year}}: exactly one saved shot. Statistically useless. Emotionally damning.",
+  "Single entry. One line on the tasting sheet and a lot of blank space side-eyeing you.",
+  "One shot on the books. One bean doesn't tell the harvest story. You tried anyway. Sort of.",
+  "The ledger shows one pull in {{year}}. Pilot episode. Nobody ordered a season.",
+  "One saved pull in {{year}}. The histogram is a single dot. The vibe is still loud.",
+  "Solo shot in {{year}}. Sample size one. Confidence interval: existential.",
+  "{{year}} logged a single pull. Either peak minimalism or you disowned the hobby mid-year.",
+  "One entry for {{year}}. The year-end party is you, the puck, and a very awkward silence.",
 ];
 
 /** 2–4 shots */
 const INTRO_HANDFUL = [
-  "{{total}} shot{{plural}} in {{year}}. Teaser trailer energy. Where's the rest.",
-  "You stopped at {{total}} in {{year}}. Grinder jammed. Scale batteries died. Dog ate the bag. Sure.",
-  "{{total}} pulls. The tasting notebook is still mostly blank lines and hope.",
-  "{{year}}: {{total}} entries. You showed up, waved, left early.",
-  "{{total}} in {{year}}. That's a tasting flight with one wing missing.",
-  "Only {{total}} saved in {{year}}. The machine warmed up; the save button took a sabbatical.",
-  "{{year}} holds {{total}} pulls. Enough for a group chat screenshot. Not enough for a pattern.",
+  "{{total}} shot{{plural}} in {{year}}. Teaser trailer energy. Where's the rest of the franchise.",
+  "You stopped at {{total}} in {{year}}. Grinder jammed. Scale batteries died. Dog ate the bag. We're not buying any of it.",
+  "{{total}} pulls. The tasting notebook is still mostly blank lines and aspirational hope.",
+  "{{year}}: {{total}} entries. You showed up, waved, left before the dip platter came out.",
+  "{{total}} in {{year}}. That's a tasting flight with one wing, no fuel, and a bad attitude.",
+  "Only {{total}} saved in {{year}}. The machine warmed up. The save button took a sabbatical.",
+  "{{year}} holds {{total}} pulls. Enough for a group chat screenshot. Not enough for a pattern. Definitely not enough for a personality.",
 ];
 
 /** 5–11 shots */
 const INTRO_COMMITTED = [
-  "{{total}} shot{{plural}} in {{year}}. Real hobby numbers. Still not enough to win a fight at brunch.",
-  "{{year}}: {{total}} saved pulls. You're past dabbling. You're in the messy middle where excuses stop working.",
-  "{{total}} visits to the puck in {{year}}. It knows your tamp pressure better than your dentist knows your flossing lie.",
+  "{{total}} shot{{plural}} in {{year}}. Real hobby numbers. Still not enough to win an argument at brunch.",
+  "{{year}}: {{total}} saved pulls. You're past dabbling. Welcome to the messy middle where excuses stop working.",
+  "{{total}} visits to the puck. It knows your tamp pressure better than your dentist knows your flossing lie.",
   "You pulled {{total}} in {{year}}. The year on paper finally looks like a year, not a typo.",
-  "{{total}} pulls in {{year}}. The drip tray earned seniority. So did your excuses folder.",
-  "{{year}}: {{total}} entries. Enough data to argue online. Not enough to win.",
+  "{{total}} pulls in {{year}}. The drip tray earned seniority. So did the excuses folder.",
+  "{{year}}: {{total}} entries. Enough data to argue online. Not enough data to win.",
+  "{{total}} pulls logged. You crossed from 'I like coffee' to 'we need to talk about the counter space'.",
 ];
 
 /** 12–29 shots */
 const INTRO_SERIAL = [
   "{{total}} shot{{plural}} in {{year}}. The machine stopped being a toy around shot twelve. You missed the memo and kept going.",
-  "{{year}}: {{total}} entries. Your kitchen now smells like a café. Your electric bill noticed.",
-  "{{total}} pulls. Neighbors know your schedule by the pump noise. Hi, Karen.",
-  "{{total}} shot{{plural}}. If descaler was loyalty points you'd have a free hat by now.",
-  "{{total}} in {{year}}. Your group head has seen more drama than your group chat.",
-  "{{year}} logged {{total}} pulls. The puck filed paperwork. HR approved overtime.",
+  "{{year}}: {{total}} entries. Your kitchen smells like a café. Your electric bill noticed and filed a complaint.",
+  "{{total}} pulls. The neighbours know your schedule by the pump rhythm. Hi, Karen. Sorry about 6 AM.",
+  "{{total}} shot{{plural}}. If descaler were loyalty points you'd have a free hat and a coronation.",
+  "{{total}} in {{year}}. Your group head has seen more drama than your group chat. Says a lot.",
+  "{{year}} logged {{total}} pulls. The puck filed paperwork. HR approved overtime. HR is you.",
+  "{{total}} entries. The grinder has opinions about you now. They are not flattering.",
 ];
 
 /** 30–59 shots */
 const INTRO_INDUSTRIAL = [
   "{{total}} shot{{plural}} in {{year}}. Your water heater knows your name. It sounds tired when it answers.",
-  "{{year}} says {{total}}. That's a shift. Overtime pay not included.",
-  "{{total}} pulls. The drip tray gets emptied more than your junk drawer.",
-  "The ledger hit {{total}} in {{year}}. Buy stock in paper towels. You already did.",
-  "{{total}} pulls in {{year}}. Your kettle filed a union grievance.",
-  "{{year}}: {{total}} entries. The countertop is a runway. The shots keep landing.",
+  "{{year}} says {{total}}. That's a shift. Overtime pay not included. Neither is therapy.",
+  "{{total}} pulls. The drip tray gets emptied more than your junk drawer and twice as often as your inbox.",
+  "The ledger hit {{total}} in {{year}}. Buy stock in paper towels. Oh wait, you already did.",
+  "{{total}} pulls in {{year}}. Your kettle filed a union grievance. It has a case.",
+  "{{year}}: {{total}} entries. The countertop is a runway. The shots keep landing. The money keeps leaving.",
+  "{{total}} in {{year}}. Your smoke alarm has learned to ignore you. So has everyone else.",
 ];
 
 /** 60+ shots */
 const INTRO_CONCERNING = [
-  "{{total}} shot{{plural}} in {{year}}. At this point the machine should be paying rent. Forward this to your landlord.",
-  "{{year}}: {{total}} entries. Your printed wrap would double as a doorstop.",
-  "{{total}} pulls. James Hoffmann has fewer tasting clips than you have pages in this wrap.",
+  "{{total}} shot{{plural}} in {{year}}. The machine should be paying rent. Forward this to your landlord.",
+  "{{year}}: {{total}} entries. Your printed wrap would double as a doorstop or a weapon.",
+  "{{total}} pulls. James Hoffmann has fewer tasting clips than you have pages in this wrap. That's a diagnosis.",
   "{{total}} shot{{plural}} in {{year}}. The puck is a coworker now. Awkward small talk included.",
-  "{{total}} in {{year}}. Your beans have a frequent-flyer tier you didn't know existed.",
-  "{{year}} says {{total}}. The boiler has tenure. You have receipts.",
+  "{{total}} in {{year}}. Your beans have a frequent-flyer tier. You didn't know it existed. It does.",
+  "{{year}} says {{total}}. The boiler has tenure. You have receipts. Your partner has questions.",
+  "{{total}} pulls. This isn't a hobby anymore, it's a lifestyle brand with one very tired customer.",
 ];
 
 function introTemplatesForTotal(total: number): readonly string[] {
@@ -156,51 +160,58 @@ function introLightTemplatesForTotal(total: number): readonly string[] {
 }
 
 const INTRO_DARK_SINGLE = [
-  "{{year}}: one shot saved. You pre-infused longer than you recorded pulls.",
-  "One pull all year. The cardboard box saw more action than the shower screen.",
-  "Single entry. If denial were a roast level you'd still be underdeveloped.",
-  "One saved shot in {{year}}. The hopper laughed. The logbook didn't.",
-  "{{year}}: solo entry. Even the WDT tool has more screen time.",
+  "{{year}}: one shot. One. Your three-grand machine pulled fewer shifts than an unpaid intern.",
+  "One pull all year. The portafilter gets more action from dust than from you. Tragic.",
+  "Single entry in {{year}}. Your Gaggia's been catfished — it thought this was serious.",
+  "One saved shot. The WDT tool has more moisture in it than your entire {{year}} did.",
+  "Solo pull. The hopper whispers your name at night. It sounds disgusted.",
+  "{{year}}: one. The boiler got blue-balled for twelve months and still waited up for you.",
 ];
 
 const INTRO_DARK_HANDFUL = [
-  "{{total}} pulls in {{year}}. Started hot. Ended weird. Story checks out.",
-  "You stopped at {{total}}. Beans cost money. Therapy costs money. Pick one leak and plug it.",
-  "{{total}} shot{{plural}}. Hobby cosplay. Real hobby still warming up.",
-  "{{total}} in {{year}}. Enough for a montage. Not enough for a plot.",
-  "{{year}}: {{total}} entries. The machine remembers every ghost pull you didn't save.",
+  "{{total}} pulls in {{year}}. That's not a hobby, that's a trial separation from the machine.",
+  "{{total}} saves. You ghosted your own espresso machine. There's a circle of hell for that.",
+  "{{total}} in {{year}}. Enough foreplay. Pull the damn shots. Save them. Grow up.",
+  "{{year}}: {{total}} entries. The machine's begging. The drip tray's bone dry. So's the vibe.",
+  "{{total}} shot{{plural}}. Fewer pulls than you have exes. Both embarrassing tallies. Related.",
+  "{{total}} in {{year}}. Watching paint dry generates more data. So does your love life, probably.",
 ];
 
 const INTRO_DARK_COMMITTED = [
-  "{{total}} shot{{plural}} in {{year}}. The machine knows your face. Your friends forgot what it looks like.",
-  "{{year}}: {{total}} entries. Your sleep schedule looks like channeling: messy spikes, no recovery.",
-  "{{total}} pulls. You've crossed from 'I like coffee' into 'the landlord left a note about steam'.",
-  "{{total}} in {{year}}. The puck filed a restraining order. It lost. You're still here.",
-  "{{year}} logged {{total}} pulls. Social battery: empty. Boiler: full.",
+  "{{total}} pulls in {{year}}. The machine knows you better than your therapist. Cheaper, louder, still judging.",
+  "{{year}}: {{total}} entries. That's a caffeine habit cosplaying as a personality.",
+  "{{total}} saves. You're not addicted, you're 'passionate'. Ask your partner which word they use.",
+  "{{total}} in {{year}}. Your partner refers to the espresso machine by name. You live in its house now.",
+  "{{year}} logged {{total}}. The puck filed a restraining order. It got denied. You're still here. Still thirsty.",
+  "{{total}} pulls. 'Hobby' is the polite word. Your bank statement uses a different one. With asterisks.",
 ];
 
 const INTRO_DARK_SERIAL = [
-  "{{total}} shot{{plural}} in {{year}}. HOA energy: suspicious. Landlord energy: counting kilowatts.",
-  "{{year}}: {{total}} pulls on record. Neighbors stopped asking what the noise is. That's worse.",
-  "{{total}} pulls. This year is long enough to qualify as a novella. Genre: kitchen horror.",
-  "{{total}} in {{year}}. Your kitchen is a franchise location. Corporate still hasn't called back.",
-  "{{year}} says {{total}}. The group head has more hours than your therapist.",
+  "{{total}} shot{{plural}} in {{year}}. You've brewed more cups than you've had honest conversations. Concerning ratio.",
+  "{{year}}: {{total}} pulls. The kitchen smells like a café. The bedroom smells like loneliness. Priorities clarified.",
+  "{{total}} entries. Even the dog leaves the room when you start the grinder. It's the principle now.",
+  "{{total}} pulls. Your downstairs neighbour knows your pump rhythm by heart. They are not charmed.",
+  "{{year}} says {{total}}. You don't have an espresso hobby. You have a beautifully chromed excuse not to leave the house.",
+  "{{total}} shots logged. Your partner's love language is 'please stop talking about channeling'.",
 ];
 
 const INTRO_DARK_INDUSTRIAL = [
-  "{{total}} shot{{plural}}. Water bill went up. Mood did not. Interesting trade.",
-  "{{year}}: {{total}} pulls. Your taste buds filed a noise complaint.",
-  "{{total}} pulls on the books. You bought a hobby and accidentally hired it full-time.",
-  "{{total}} in {{year}}. The drip tray has PTO accrual. You do not.",
-  "{{year}}: {{total}} entries. Scale batteries fear you. So does free time.",
+  "{{total}} shot{{plural}}. The water department sends Christmas cards now. Signed, warmly.",
+  "{{year}}: {{total}} pulls. That's not caffeine dependence, that's a lifestyle with a pressure gauge.",
+  "{{total}} pulls on the books. The bags under your eyes pay more rent than most of your friends.",
+  "{{total}} in {{year}}. You traded a personality for a pressure profile. Someone should tell you. Gently.",
+  "{{year}}: {{total}} entries. The machine is an emotional support appliance now. HR knows. HR is you.",
+  "{{total}} shots. Your bedroom gets less heat than your portafilter. And it shows. In your posture. And your love life.",
 ];
 
 const INTRO_DARK_CONCERNING = [
-  "{{total}} shot{{plural}} in {{year}}. Go outside. The sun is free. The beans are not.",
-  "{{year}} says {{total}}. If this were a podcast it would need a content warning for steam burns.",
-  "{{total}} pulls. Your portafilter has seniority. You have bags under your eyes. Match made.",
-  "{{total}} in {{year}}. The machine should invoice you. You'd still pay.",
-  "{{year}}: {{total}} pulls. Your calendar is just pump cycles with names scribbled on the margin.",
+  "{{total}} shot{{plural}} in {{year}}. The machine should claim you on its taxes. Go outside. Talk to a person. Any person.",
+  "{{year}} says {{total}}. If this were a sex life the divorce would already be finalised.",
+  "{{total}} pulls. You've pulled more shots than you've had real conversations. We did the math. You won't like it.",
+  "{{total}} in {{year}}. Pour-over people look at you with pity. Pour-over people. Let that sink in.",
+  "{{year}}: {{total}} pulls. The boiler has more intimacy with your hands than your partner does. Fix one. We'd pick that one.",
+  "{{total}} shots. Three espresso machines live in this house. Only one of them is housebroken. It's not you.",
+  "{{total}} in {{year}}. At this rate the machine inherits everything in the will. It's earned it.",
 ];
 
 function introDarkTemplatesForTotal(total: number): readonly string[] {
@@ -227,23 +238,27 @@ const INTRO_EMPTY_LIGHT = [
 ];
 
 const INTRO_EMPTY_DARK = [
-  "No shots in {{year}}. Empty drawer. Full collection of excuses. We see you.",
-  "Nothing saved. Quit the hobby or quit hiding the cups. Half measures taste like old beans.",
-  "Not a single saved pull. You polished the machine. You skipped the saves. Priorities noted.",
-  "{{year}}: zero entries. The puck got ghosted harder than your old grinder settings.",
-  "No data for {{year}}. Either discipline or denial. Both stain the basket.",
+  "No shots in {{year}}. The machine's celibate by default. That's on you.",
+  "Zero pulls. You've paid rent on a countertop fling and left it untouched. Cruel and unusual.",
+  "Nothing saved. The portafilter's drier than a regulatory filing. Do something.",
+  "{{year}}: zero entries. Twelve months of premium abstinence. From espresso. Congrats, I guess.",
+  "No data for {{year}}. You own a grinder that costs more than most people's rent. For what. For what.",
+  "Not a single saved pull. You polished the machine and skipped the saves. That's a kink, technically.",
 ];
 
 const INTRO_TITLES_DARK = [
   "Your Year, Unfiltered",
-  "Shot Receipts (NSFW-ish)",
+  "Shot Receipts: Now With Swearing",
   "Espresso Autopsy: Rated R",
-  "Annual Puck Postmortem: Spicy Edition",
-  "Boiling Point (Emotional)",
+  "Annual Puck Postmortem: Boiling Hot",
   "Boiler Holding Grudges",
-  "Home Barista, Zero Chill",
-  "Thermal Shock (Emotional)",
+  "Home Barista, Zero Shame",
   "Pressure Profile: Unhinged",
+  "Nine Bars And A Nervous Breakdown",
+  "Dark Roast: Director's Cut",
+  "The Portafilter Files: NC-17",
+  "Bare Bars And Bad Decisions",
+  "Caffeinated And Cornered",
 ];
 
 export const INTRO_TITLES = [
@@ -275,21 +290,21 @@ const UNRATED_TITLES = [
 ];
 
 const UNRATED_ZERO_SPICY = [
-  "{{total}} pulls, zero star taps. You wrote the receipts. You refused the verdict.",
-  "Not a single rating across {{total}} shot{{plural}}. Stars work. Your tap finger didn't.",
-  "{{total}} entries, {{rated}} ratings. Minimal feedback. Maximum saves. Pick a lane.",
-  "You saved {{total}} shot{{plural}} and rated none. The stars want a vote. You're ghosting.",
-  "{{total}} shot{{plural}}, zero ratings. Detailed telemetry. Zero opinions. Brave combo.",
-  "Across {{total}} pulls: no stars. Either perfect every time or allergic to closure.",
+  "{{total}} pulls, zero star taps. You wrote the receipts. You refused the verdict. Tell us about your commitment issues.",
+  "Not a single rating across {{total}} shot{{plural}}. Stars work. Your tap finger didn't. Unclear why.",
+  "{{total}} entries, {{rated}} ratings. Minimal feedback. Maximum saves. Pick a lane, champ.",
+  "You saved {{total}} shot{{plural}} and rated none. The stars want a vote. You're ghosting the election.",
+  "{{total}} shot{{plural}}, zero ratings. Detailed telemetry. Zero opinions. Impressively gutless.",
+  "Across {{total}} pulls: no stars. Either perfect every time or allergic to closure. We know which.",
   "{{total}} saves, not one star. The log is loud. Your verdict is mime mode.",
 ];
 
 const UNRATED_ZERO_MEDIUM = [
-  "{{total}} shot{{plural}} with no ratings. Filing game strong. Opinion game absent.",
-  "Zero stars on {{total}} pulls in {{year}}. Loud machine. Quiet ratings.",
-  "{{total}} shots, no ratings. Crema got judged by your face alone. The logbook never found out.",
-  "No ratings across {{total}} pulls. Mystery season. Every cup is a cliffhanger.",
-  "{{total}} entries, stars untouched. Either zen detachment or procrastination cosplay.",
+  "{{total}} shot{{plural}} with no ratings. Filing game strong. Opinion game missing in action.",
+  "Zero stars on {{total}} pulls in {{year}}. Loud machine. Quiet ratings. Suspicious silence.",
+  "{{total}} shots, no ratings. Crema got judged by your face alone. The logbook will never know.",
+  "No ratings across {{total}} pulls. Mystery season. Every cup a cliffhanger. No resolution.",
+  "{{total}} entries, stars untouched. Either zen detachment or procrastination cosplay. Probably the latter.",
 ];
 
 const UNRATED_ZERO_MILD = [
@@ -300,19 +315,19 @@ const UNRATED_ZERO_MILD = [
 ];
 
 const UNRATED_LOW_SPICY = [
-  "{{pct}}% rated. {{unrated}} pulls hiding in plain sight. Give a star. It's free. It hurts.",
-  "You starred {{rated}} of {{total}}. The rest are mystery sink shots until you own them.",
+  "{{pct}}% rated. {{unrated}} pulls hiding in plain sight. Give a star. It's free. It stings.",
+  "You starred {{rated}} of {{total}}. The rest are mystery sink shots until you own them like an adult.",
   "Only {{pct}}% bothered with a rating. Privacy is fine. Cowardice is also fine. We know which this is.",
-  "{{pct}}% coverage. {{unrated}} pulls in witness protection. Stars know where you live.",
-  "Rated {{rated}}, shrugged at {{unrated}}. Picky with saves. Shy with judgment.",
+  "{{pct}}% coverage. {{unrated}} pulls in witness protection. The stars have your address.",
+  "Rated {{rated}}, shrugged at {{unrated}}. Picky with saves. Shy with judgment. Grown adult behaviour? Debatable.",
 ];
 
 const UNRATED_LOW_MEDIUM = [
-  "{{pct}}% coverage on {{total}} pulls. Detailed pulls. Sparse opinions. Interesting combo.",
-  "{{rated}} rated, {{unrated}} shrugged off. The puck did the work. Stars stayed on the bench.",
-  "Roughly {{pct}}% got a star. The rest are on mute. We filled in the blanks. Poorly.",
-  "{{pct}}% rated across {{total}}. Strong data. Weak verdicts.",
-  "{{unrated}} unrated pulls still lurking. Stars optional. Guessing mandatory.",
+  "{{pct}}% coverage on {{total}} pulls. Detailed pulls. Sparse opinions. Passionate neutrality.",
+  "{{rated}} rated, {{unrated}} shrugged off. The puck did the work. The stars stayed on the bench.",
+  "Roughly {{pct}}% got a star. The rest are on mute. We filled in the blanks. Poorly. Rudely.",
+  "{{pct}}% rated across {{total}}. Strong data. Weak verdicts. Mixed signals.",
+  "{{unrated}} unrated pulls still lurking. Stars optional. Guessing mandatory. Guessing unkind.",
 ];
 
 const UNRATED_LOW_MILD = [
@@ -334,21 +349,22 @@ const PROFILE_TITLES = [
 ];
 
 const PROFILE_SPICY = [
-  `"{{profile}}" showed up {{count}} times. Other profiles exist. Barely.`,
-  `"{{profile}}" × {{count}}. Variety pack sold separately. You never opened it.`,
-  `{{count}} pulls on "{{profile}}". New recipe lives in your head rent-free. Never in the machine.`,
-  `"{{profile}}" owns {{count}} entries. One recipe. One groove. One rut.`,
-  `"{{profile}}" clocked {{count}}. The other slots are decorative. Expensive decorative.`,
-  `{{count}}× "{{profile}}". Commitment issues, but only with change.`,
-  `"{{profile}}" again: {{count}}. Groundhog Day, but the groundhog pulls ristrettos.`,
+  `"{{profile}}" showed up {{count}} times. Other profiles technically exist. Barely.`,
+  `"{{profile}}" × {{count}}. Variety pack sold separately. You never opened it. Probably never will.`,
+  `{{count}} pulls on "{{profile}}". New recipes live rent-free in your head. Never in the machine. Lease forever pending.`,
+  `"{{profile}}" owns {{count}} entries. One recipe. One groove. One rut with a pretty UI.`,
+  `"{{profile}}" clocked {{count}}. The other slots are decorative. Expensive decorative. Shameful decorative.`,
+  `{{count}}× "{{profile}}". Commitment issues, but only with change. Classic.`,
+  `"{{profile}}" again: {{count}}. Groundhog Day, but the groundhog pulls ristrettos and regrets.`,
 ];
 
 const PROFILE_MEDIUM = [
-  `"{{profile}}" led at {{count}} shots. Consistent. Predictable. Your grinder could finish your sentences.`,
-  `"{{profile}}" clocked {{count}}. Reliable like a door that always creaks the same way.`,
-  `{{count}}× "{{profile}}". If it ain't broke you still won't touch the other dials.`,
-  `"{{profile}}" tops the board at {{count}}. Familiar lane. Fast checkout.`,
-  `{{count}} entries on "{{profile}}". Rotation exists in theory. Not in practice.`,
+  `"{{profile}}" led at {{count}} shots. Consistent. Predictable. Your grinder finishes your sentences now.`,
+  `"{{profile}}" clocked {{count}}. Reliable like a door that always creaks the same way at 6 AM.`,
+  `{{count}}× "{{profile}}". If it ain't broke you still won't touch the other dials. Or any dials.`,
+  `"{{profile}}" tops the board at {{count}}. Familiar lane. Fast checkout. Zero growth.`,
+  `{{count}} entries on "{{profile}}". Rotation exists in theory. In practice, a museum exhibit.`,
+  `"{{profile}}" at {{count}}. That's a comfort zone with a serial number.`,
 ];
 
 const PROFILE_MILD = [
@@ -370,19 +386,20 @@ const RATING_TITLES = [
 ];
 
 const RATING_SPICY = [
-  `Mean {{avg}} / 5. Argue with the stars. We brought popcorn.`,
-  `{{avg}} average. Middle of the road. Middle of the cup. Middle of the feelings.`,
-  `You averaged {{avg}}. Five stars exist. You used some of them. Math happened.`,
+  `Mean {{avg}} / 5. Argue with the stars. We brought popcorn and a refund form.`,
+  `{{avg}} average. Middle of the road. Middle of the cup. Middle of the feelings. Middle is crowded.`,
+  `You averaged {{avg}}. Five stars exist. You used some of them. Math has opinions.`,
   `{{avg}} on the mean. Neither hero nor villain. Main character of mediocrity.`,
-  `Average {{avg}}. Stars had opinions. You averaged them into mush.`,
+  `Average {{avg}}. Stars had opinions. You averaged them into a shrug.`,
+  `{{avg}}. That's a participation trophy written in numerals.`,
 ];
 
 const RATING_MEDIUM = [
-  `Your average landed at {{avg}}. Fine. Mid. Fine again.`,
-  `{{avg}}. Not embarrassing. Not braggy. Proud-ish.`,
-  `Average {{avg}}. Three stars is a mood. Own it or fix it.`,
-  `Mean {{avg}}. Honest year. Honest number.`,
-  `{{avg}} overall. Steady hand on the star button.`,
+  `Your average landed at {{avg}}. Fine. Mid. Fine again. Comfortable, almost embarrassingly so.`,
+  `{{avg}}. Not embarrassing. Not braggy. Proud-ish. The safest emotion.`,
+  `Average {{avg}}. Three stars is a mood. Own it or fix it. We're not your life coach.`,
+  `Mean {{avg}}. Honest year. Honest number. Honesty isn't always flattering.`,
+  `{{avg}} overall. Steady hand on the star button. Sleepy thumb on the growth dial.`,
 ];
 
 const RATING_MILD = [
@@ -404,18 +421,20 @@ const BAD_TITLES = [
 ];
 
 const BAD_SPICY = [
-  `{{bad}} shots at ≤2★. Rough year. Rougher cup. We counted.`,
-  `{{bad}} pulls at two stars or below. The sink remembers. So does the notebook.`,
-  `{{bad}} low-rated shots. Bad days stack. Yours made a pile.`,
-  `{{bad}} stinkers on record. Stars were not shy. Neither were we.`,
-  `{{bad}} pulls at two stars or less. The puck filed complaints in triplicate.`,
+  `{{bad}} shots at ≤2★. Rough year. Rougher cup. We counted. Twice.`,
+  `{{bad}} pulls at two stars or below. The sink remembers. So does the notebook. So do we.`,
+  `{{bad}} low-rated shots. Bad days stack. Yours built a skyscraper.`,
+  `{{bad}} stinkers on record. The stars weren't shy. Neither were we. Neither was the drain.`,
+  `{{bad}} pulls at two stars or less. The puck filed complaints in triplicate. Legal is involved.`,
+  `{{bad}} rough ones. A greatest-hits compilation of disappointment.`,
 ];
 
 const BAD_MEDIUM = [
-  `{{bad}} pulls at two stars or less. Hydrate. WDT. Try again tomorrow.`,
-  `{{bad}} rough entries. Off days happen. Yours happened repeatedly.`,
-  `{{bad}} low stars. Fixable pattern. Annoying pattern.`,
-  `{{bad}} tough pulls. Dial moved. Stars moved faster.`,
+  `{{bad}} pulls at two stars or less. Hydrate. WDT. Try again tomorrow. Lower the expectations.`,
+  `{{bad}} rough entries. Off days happen. Yours happened repeatedly, like a bad subscription.`,
+  `{{bad}} low stars. Fixable pattern. Annoying pattern. Still yours, though.`,
+  `{{bad}} tough pulls. The dial moved. The stars moved faster. In the wrong direction.`,
+  `{{bad}} stinkers. Not enough to panic. Enough to notice.`,
 ];
 
 const BAD_MILD = [
@@ -436,17 +455,18 @@ const BALANCE_TITLES = [
 ];
 
 const BALANCE_BITTER_SPICY = [
-  `Bitter led ({{bitter}}). Long pulls. Long faces. Long year.`,
-  `{{bitter}} bitter notes. Dial coarser. Breathe deeper. Repeat.`,
-  `Bitter wins: {{bitter}}. Sour {{sour}} watched from the bleachers.`,
-  `{{bitter}} bitter tags. Channeling ran long. Recovery did not.`,
+  `Bitter led ({{bitter}}). Long pulls. Long faces. Long year. Long therapy bill.`,
+  `{{bitter}} bitter notes. Dial coarser. Breathe deeper. Repeat until something changes. Don't hold your breath.`,
+  `Bitter wins: {{bitter}}. Sour {{sour}} watched from the bleachers, taking notes.`,
+  `{{bitter}} bitter tags. Channeling ran long. Recovery did not. Neither did patience.`,
+  `Bitter ruled the year ({{bitter}}). The cup kept asking why. You kept pulling.`,
 ];
 
 const BALANCE_BITTER_MEDIUM = [
-  `Bitter: {{bitter}}. Dial coarser or own the bite.`,
-  `Bitter won ({{bitter}}). Sour: {{sour}}. The puck picked sides.`,
-  `{{bitter}} bitter entries. Balanced {{balanced}} tried to keep peace.`,
-  `Bitter led at {{bitter}}. Bright side: you labeled it honestly.`,
+  `Bitter: {{bitter}}. Dial coarser or own the bite like a character trait.`,
+  `Bitter won ({{bitter}}). Sour: {{sour}}. The puck picked sides. It did not pick yours.`,
+  `{{bitter}} bitter entries. Balanced {{balanced}} tried to keep peace. It got overruled.`,
+  `Bitter led at {{bitter}}. Bright side: you labelled it honestly. That counts for something. A little.`,
 ];
 
 const BALANCE_BITTER_MILD = [
@@ -456,17 +476,18 @@ const BALANCE_BITTER_MILD = [
 ];
 
 const BALANCE_SOUR_SPICY = [
-  `Sour dominated ({{sour}}). Fast shot or fine grind. Pick a villain and yell at it.`,
-  `{{sour}} sour hits. Tongue curled. Eyebrow raised. Cup agrees.`,
-  `Sour: {{sour}}. Bright notes. Loud notes. Neighbors heard them too.`,
-  `{{sour}} sour tags. Lemonade year. Espresso costume.`,
+  `Sour dominated ({{sour}}). Fast shot or fine grind. Pick a villain and yell at it until it fixes itself.`,
+  `{{sour}} sour hits. Tongue curled. Eyebrow raised. Cup agrees. The neighbours heard the wince.`,
+  `Sour: {{sour}}. Bright notes. Loud notes. Notes that linger like regret.`,
+  `{{sour}} sour tags. Lemonade year. Espresso costume. Neither fooled anyone.`,
+  `Sour took the crown ({{sour}}). Balanced got bronze. Bitter DNF'd.`,
 ];
 
 const BALANCE_SOUR_MEDIUM = [
-  `Sour: {{sour}}. Bloom longer or grind coarser. Or keep suffering. Your call.`,
-  `Sour notes: {{sour}}. Bright cup. Bright mood. Bright regret.`,
-  `{{sour}} sour entries. Bitter {{bitter}} lost the race. Barely.`,
-  `Sour led ({{sour}}). Balanced {{balanced}} sent thoughts and prayers.`,
+  `Sour: {{sour}}. Bloom longer or grind coarser. Or keep suffering, that's a valid path.`,
+  `Sour notes: {{sour}}. Bright cup. Bright mood. Bright regret. The holy trinity.`,
+  `{{sour}} sour entries. Bitter {{bitter}} lost the race. Barely. On the photo finish.`,
+  `Sour led ({{sour}}). Balanced {{balanced}} sent thoughts and prayers. That's all it could send.`,
 ];
 
 const BALANCE_SOUR_MILD = [
@@ -476,10 +497,11 @@ const BALANCE_SOUR_MILD = [
 ];
 
 const BALANCE_WIN = [
-  `Balanced entries: {{balanced}}. Rare. Annoy your friends with a photo of the cup.`,
-  `{{balanced}} balanced. Calm year in the cup. Weird flex. Good flex.`,
-  `Balanced won ({{balanced}}). Bitter {{bitter}} and sour {{sour}} took notes.`,
-  `{{balanced}} balanced pulls. Adult palate. Childish hobby. Balanced.`,
+  `Balanced entries: {{balanced}}. Rare. Annoy your friends with a photo of the cup. Repeatedly.`,
+  `{{balanced}} balanced. Calm year in the cup. Weird flex. Good flex. Smug flex.`,
+  `Balanced won ({{balanced}}). Bitter {{bitter}} and sour {{sour}} took notes. They did not take the W.`,
+  `{{balanced}} balanced pulls. Adult palate. Childish hobby budget. Balanced.`,
+  `Balanced led ({{balanced}}). Competence, on purpose, in espresso. Terrifying.`,
 ];
 
 const PEAK_TITLES = [
@@ -493,17 +515,18 @@ const PEAK_TITLES = [
 ];
 
 const PEAK_NIGHT_SPICY = [
-  `Peak {{hour}}, but {{pct}}% after dark. Sleep exists. You treated it as optional.`,
-  `Busiest around {{hour}}. {{pct}}% in goblin hours. Third wave meets third shift.`,
-  `{{pct}}% after dark near {{hour}}. The sun is free. You declined the coupon.`,
-  `Clustered at {{hour}} with {{pct}}% night pulls. Boiler has a night shift. You are the shift.`,
+  `Peak {{hour}}, but {{pct}}% after dark. Sleep exists. You treat it as optional.`,
+  `Busiest around {{hour}}. {{pct}}% in goblin hours. Third wave meets third shift meets third round.`,
+  `{{pct}}% after dark near {{hour}}. The sun is free. You declined the coupon repeatedly.`,
+  `Clustered at {{hour}} with {{pct}}% night pulls. The boiler has a night shift. You are the shift.`,
+  `{{pct}}% nocturnal near {{hour}}. Sleep is a stranger. Espresso is your roommate.`,
 ];
 
 const PEAK_NIGHT_MEDIUM = [
-  `You clustered around {{hour}}. One more episode energy, except it's espresso.`,
-  `Most active near {{hour}}. {{pct}}% in goblin hours. The boiler knows your secrets.`,
-  `{{hour}} peak with {{pct}}% late pulls. Consistent night owl. Inconsistent bedtime.`,
-  `Busy around {{hour}}; {{pct}}% after dark. Schedule says morning person. Data disagrees.`,
+  `You clustered around {{hour}}. 'One more episode' energy, except it's espresso. Same result.`,
+  `Most active near {{hour}}. {{pct}}% in goblin hours. The boiler knows your secrets now.`,
+  `{{hour}} peak with {{pct}}% late pulls. Consistent night owl. Inconsistent bedtime. Reliable chaos.`,
+  `Busy around {{hour}}; {{pct}}% after dark. Schedule says morning person. The data throws shade.`,
 ];
 
 const PEAK_NIGHT_MILD = [
@@ -513,10 +536,10 @@ const PEAK_NIGHT_MILD = [
 ];
 
 const PEAK_DAY = [
-  `Busiest hour: {{hour}}. Caffeine on a schedule. Jitters sold separately.`,
-  `Peak {{hour}}. Boiler hot. You punctual. Rare win.`,
-  `Most pulls near {{hour}}. Civilized hours. Suspiciously responsible.`,
-  `{{hour}} is your rush. Alarm clock energy. Not goblin energy.`,
+  `Busiest hour: {{hour}}. Caffeine on a schedule. Jitters sold separately. Pay in cortisol.`,
+  `Peak {{hour}}. Boiler hot. You punctual. Rare win. Mark the calendar.`,
+  `Most pulls near {{hour}}. Civilised hours. Suspiciously responsible. We're watching.`,
+  `{{hour}} is your rush. Alarm clock energy. Not goblin energy. Adulthood detected.`,
   `Clustered at {{hour}}. Sun up. Machine up. Morale negotiable.`,
 ];
 
@@ -531,17 +554,18 @@ const PRESSURE_TITLES = [
 ];
 
 const PRESSURE_SPICY = [
-  `Biggest swing: {{swing}} bar. Prep was messy. Gauge said it out loud.`,
-  `{{swing}} bar peak swing. The puck threw a fit. You saved the pull anyway.`,
-  `{{swing}} bar drama. Opus in three acts: ramp, panic, apology.`,
-  `Swing hit {{swing}} bar. Needle moved like it owed money.`,
+  `Biggest swing: {{swing}} bar. Prep was messy. The gauge said it out loud. The neighbours heard.`,
+  `{{swing}} bar peak swing. The puck threw a fit. You saved the pull anyway. Questionable loyalty.`,
+  `{{swing}} bar drama. Opus in three acts: ramp, panic, apology. No curtain call.`,
+  `Swing hit {{swing}} bar. The needle moved like it owed money and saw a bailiff.`,
+  `{{swing}} bar peak. Prep chaos. Recovery theatre. Encore denied.`,
 ];
 
 const PRESSURE_MEDIUM = [
-  `Max swing {{swing}} bar. Opinions happened. Pressure joined in.`,
-  `{{swing}} bar. Loud needle. Quiet excuses.`,
-  `Peak swing {{swing}} bar. Prep wobbled. Gauge tattled.`,
-  `{{swing}} bar range. Not catastrophic. Not boring.`,
+  `Max swing {{swing}} bar. Opinions happened. Pressure joined in. Nobody mediated.`,
+  `{{swing}} bar. Loud needle. Quiet excuses. Awkward silence.`,
+  `Peak swing {{swing}} bar. Prep wobbled. Gauge tattled to everyone in earshot.`,
+  `{{swing}} bar range. Not catastrophic. Not boring. Somewhere between.`,
 ];
 
 const PRESSURE_MILD = [
@@ -561,17 +585,18 @@ const DIALIN_TITLES = [
 ];
 
 const DIALIN_SPICY = [
-  `"{{bean}}": {{n}} shots before a 4★. You and that bag got way too familiar.`,
-  `{{n}} attempts on "{{bean}}" before a 4★. Slow burn. Heavy bill.`,
-  `{{n}} pulls on "{{bean}}" until four stars. The bag filed for overtime.`,
-  `"{{bean}}" needed {{n}} tries. Romance arc longer than the shot itself.`,
+  `"{{bean}}": {{n}} shots before a 4★. You and that bag got way too familiar. Both regret it.`,
+  `{{n}} attempts on "{{bean}}" before a 4★. Slow burn. Heavy bill. Hostile beans.`,
+  `{{n}} pulls on "{{bean}}" until four stars. The bag filed for overtime and severance.`,
+  `"{{bean}}" needed {{n}} tries. A romance arc longer than the shot itself. Messier, too.`,
+  `"{{bean}}": {{n}} warm-ups. The bean ghosted first. You kept texting.`,
 ];
 
 const DIALIN_MEDIUM = [
-  `"{{bean}}" needed {{n}} tries before a 4★. Persistence or denial. Bag's empty either way.`,
-  `{{n}} warm-ups on "{{bean}}". The dial moved. Your patience didn't.`,
-  `{{n}} shots before a 4★ on "{{bean}}". Tuition paid in beans.`,
-  `"{{bean}}": {{n}} attempts. Slow class. You still graduated.`,
+  `"{{bean}}" needed {{n}} tries before a 4★. Persistence or denial. The bag's empty either way.`,
+  `{{n}} warm-ups on "{{bean}}". The dial moved. Your patience didn't. Your wallet did.`,
+  `{{n}} shots before a 4★ on "{{bean}}". Tuition paid in beans. Education questionable.`,
+  `"{{bean}}": {{n}} attempts. Slow class. You still graduated. Barely.`,
 ];
 
 const DIALIN_MILD = [
@@ -592,11 +617,11 @@ const BEAN_TITLES = [
 ];
 
 const BEAN_LINES = [
-  `"{{bean}}": {{count}} shots. House bean. House rules. House mess.`,
-  `"{{bean}}" × {{count}}. Other bags watched. Judged. Got ignored.`,
-  `{{count}}× "{{bean}}". Rotation is a suggestion. You declined.`,
-  `"{{bean}}" led with {{count}}. Shelf politics: ruthless.`,
-  `{{count}} pulls on "{{bean}}". Loyal customer. Fickle explorer.`,
+  `"{{bean}}": {{count}} shots. House bean. House rules. House mess. House embarrassment.`,
+  `"{{bean}}" × {{count}}. Other bags watched. Judged. Got ignored. Filed complaints.`,
+  `{{count}}× "{{bean}}". Rotation is a suggestion. You declined. Repeatedly. Smugly.`,
+  `"{{bean}}" led with {{count}}. Shelf politics: ruthless. Your loyalty: awkward.`,
+  `{{count}} pulls on "{{bean}}". Loyal customer. Fickle explorer. Brave combo.`,
 ];
 
 const OUTRO_TITLES = [
@@ -612,13 +637,13 @@ const OUTRO_TITLES = [
 
 const OUTRO_LINES = [
   "Not Spotify. Smaller portafilter. Same urge to brag about numbers nobody asked for.",
-  "See you next year. Save your pulls often. Clean the shower screen sometimes.",
-  "Same time next year. Fewer sink shots would be neat. We won't hold our breath.",
-  "That's the show. Puck stays salty. You stay caffeinated.",
+  "See you next year. Save your pulls often. Clean the shower screen sometimes. We beg.",
+  "Same time next year. Fewer sink shots would be neat. We won't hold our breath. We'd suffocate.",
+  "That's the show. The puck stays salty. You stay caffeinated. Equilibrium.",
   "Step away from the screen. Pull another shot. This wrap will still be here. Still judging.",
-  "Fin. Dial something in. Break something. Repeat. It's a hobby.",
-  "Year logged. Screens off. Puck still remembers that one Tuesday.",
-  "Wrap ends here. The hobby doesn't. Rinse the blind basket for once.",
+  "Fin. Dial something in. Break something. Repeat. That's the hobby. That's the whole thing.",
+  "Year logged. Screens off. The puck still remembers that one Tuesday. We all do.",
+  "Wrap ends here. The hobby doesn't. Rinse the blind basket for once. Just once. Please.",
 ];
 
 const OUTRO_LINES_LIGHT = [
@@ -630,12 +655,14 @@ const OUTRO_LINES_LIGHT = [
 ];
 
 const OUTRO_DARK = [
-  "Not Spotify. Save more pulls next year. Thicker year on paper. Thinner excuses. Pick one to start.",
-  "Step away. Yeet the guilt. Come back when the crema stops lying.",
-  "That's the show. If the puck could talk it would ask for a raise.",
-  "Fin. Outside exists. Beans cost money. So does pride. Budget accordingly.",
-  "Close the app. Open a window. The boiler exhaled; you should too.",
-  "Year ends. The drip tray does not forgive. It does empty.",
+  "Not Spotify. Smaller portafilter. Bigger ego. Save more pulls. Thicker spine. Pick one.",
+  "Step away. Yeet the guilt. Come back when the crema stops lying to your face.",
+  "That's the show. If the puck could talk it would ask for hazard pay and a therapist.",
+  "Fin. Outside exists. Pride costs. Beans cost more. Budget accordingly.",
+  "Close the app. Open a window. The boiler exhaled. Do the same. Please.",
+  "Year ends. The drip tray forgives nothing. It does empty. Learn from it.",
+  "Wrap over. Go touch grass. Then the puck. In that order. Non-negotiable.",
+  "Show's done. The machine deserves better. So, probably, does everyone in your life. Harsh but fair.",
 ];
 
 const BEAN_LINES_LIGHT = [
@@ -646,64 +673,73 @@ const BEAN_LINES_LIGHT = [
 ];
 
 const BEAN_DARK = [
-  `"{{bean}}" × {{count}}. Other bags died waiting for their turn.`,
-  `{{count}} shots of "{{bean}}". Branch out. The cupboard is a graveyard.`,
-  `"{{bean}}" owns you now. Bag's empty. Wallet lighter. Heart confused.`,
-  `{{count}}× "{{bean}}". Monogamy with a plant. Weird flex. On brand.`,
-  `"{{bean}}" at {{count}}. Rotation is a rumor. Other origins are NPCs.`,
+  `"{{bean}}" × {{count}}. Other bags died of old age in the cupboard. You didn't even send flowers.`,
+  `{{count}} shots of "{{bean}}". Branch out. The shelf is a morgue. Some of those bags had kids.`,
+  `"{{bean}}" owns you now. Bag empty. Wallet lighter. Dignity negotiable.`,
+  `{{count}}× "{{bean}}". Monogamy with a plant. On brand for a caffeine hermit.`,
+  `"{{bean}}" at {{count}}. Rotation is a rumor. Other origins are NPCs in your kitchen MMO.`,
+  `{{count}} pulls on "{{bean}}". That's not loyalty, that's commitment trauma with tasting notes.`,
 ];
 
 const PROFILE_DARK = [
-  `"{{profile}}" {{count}} times. Other profiles rot. You like rot.`,
-  `{{count}}× "{{profile}}". One slot life. One recipe life. One personality left.`,
-  `"{{profile}}" again and again. The machine stopped asking for variety. So did we.`,
-  `"{{profile}}" owns {{count}} entries. Change is free. You paid for sameness.`,
-  `{{count}} pulls on "{{profile}}". The rut has Wi-Fi now.`,
+  `"{{profile}}" {{count}} times. Same recipe, same rut, same energy as texting your ex at 2 AM.`,
+  `{{count}}× "{{profile}}". One profile. One life choice. One personality trait left. Tragic.`,
+  `"{{profile}}" again. And again. The other slots are nervous-fidget buttons now.`,
+  `"{{profile}}" owns {{count}} entries. Variety is free. You paid for the settings menu and never opened it.`,
+  `{{count}} pulls on "{{profile}}". That's not dedication, that's intimacy issues with a touchscreen.`,
+  `"{{profile}}" × {{count}}. The other profiles have cobwebs. So does your nightstand drawer. We're not asking.`,
+  `{{count}}× "{{profile}}". If this recipe were a relationship it would be codependent. You'd stay anyway.`,
 ];
 
 const RATING_DARK = [
-  `{{avg}} average. Number goes here. Pride goes wherever pride goes.`,
-  `Mean {{avg}}. Three stars is a shrug in numeric form.`,
-  `{{avg}} on the dial. Grinder stayed silent. So did the crowd.`,
-  `{{avg}} mean. Stars tried to speak. You averaged them into beige.`,
-  `Average {{avg}}. Math did its job. Hope did not.`,
+  `{{avg}} average. That's a "yeah it's fine" from someone about to break up with you.`,
+  `Mean {{avg}}. Three stars is what you'd give a motel with clean towels and no bed bugs. Brave.`,
+  `{{avg}} on the mean. Hope dies first. Ratings die second. The beans pay for both funerals.`,
+  `{{avg}} mean. The stars tried. The puck tried. You averaged the passion straight out of it.`,
+  `Average {{avg}}. Mediocrity, documented. The receipts will outlive us all.`,
+  `Mean {{avg}}. Your palate went beige and you let it happen. In public. On the internet.`,
 ];
 
 const BAD_DARK = [
-  `{{bad}} shots at two stars or below. Bad runs happen. Yours ran.`,
-  `{{bad}} sink-adjacent pulls. Drain got fed. Ego got trimmed.`,
-  `{{bad}} disasters. Prep was loud. Stars were honest.`,
-  `{{bad}} rough pulls. The cup said no. You saved the receipt anyway.`,
-  `{{bad}} low stars. Off days happen. Yours formed a union.`,
+  `{{bad}} shots at two stars or below. The drain got fed more than you did. It's thriving, actually.`,
+  `{{bad}} sink-adjacent pulls. Each one a tiny tragedy. Collectively, a monument.`,
+  `{{bad}} disasters. Prep was loud. The cup was honest. The recap is brutal.`,
+  `{{bad}} rough pulls. If crying over spilled espresso counted as cardio you'd be shredded.`,
+  `{{bad}} low stars. Your basket has seen things. It can't unsee them. Neither can we.`,
+  `{{bad}} sink shots. That's a body count, technically. The drain is unionising.`,
 ];
 
 const UNRATED_ZERO_DARK = [
-  `{{total}} pulls, zero ratings. Stars are free. You still hoarded them.`,
-  `Not one star across {{total}} shots. Paper trail loud. Ratings shy.`,
-  `{{total}} entries, zero stars. Opinions optional. Regret included.`,
-  `Zero stars on {{total}} saves. Verdicts declined. Drama inferred.`,
-  `{{total}} pulls unrated. Either perfection or cowardice. Both sting.`,
+  `{{total}} pulls, zero ratings. You kept the receipts and burned the verdict. Cowards sleep well.`,
+  `Not one star across {{total}} shots. That's not humility, that's avoidance with extra steps.`,
+  `{{total}} entries, zero stars. Every cup a Schrödinger's disappointment.`,
+  `Zero stars on {{total}} saves. You rated the weather, your food, strangers' parking — not this. Weird.`,
+  `{{total}} pulls unrated. Grown adult, refuses to commit to a number between one and five. Deeply embarrassing.`,
+  `{{total}} saves, no stars. The logbook has more spine than the rater. The rater is you.`,
 ];
 
 const UNRATED_LOW_DARK = [
-  `{{pct}}% rated. {{unrated}} pulls hiding in the pile like bad shots at a party.`,
-  `You starred {{rated}} of {{total}}. The rest rot in unrated purgatory.`,
-  `{{pct}}% coverage. {{unrated}} pulls never faced the jury.`,
-  `Rated {{rated}}, dodged {{unrated}}. Picky witness. Silent judge.`,
+  `{{pct}}% rated. {{unrated}} pulls hiding like unpaid invoices. The stars are filing suit.`,
+  `You starred {{rated}} of {{total}}. The rest rot in unrated purgatory, unloved and unnumbered.`,
+  `{{pct}}% coverage. {{unrated}} pulls never faced the jury. Bet we know why.`,
+  `Rated {{rated}}, dodged {{unrated}}. Picky witness. Silent judge. Entire defense attorney.`,
+  `Only {{pct}}% rated. The rest got ghosted harder than a Tinder match who opens with their ayahuasca journey.`,
 ];
 
 const BALANCE_BITTER_DARK = [
-  `Bitter led ({{bitter}}). Long pulls. Bitter finish. Honest year.`,
-  `{{bitter}} bitter wins. Tongue remembers. So does the notebook.`,
-  `Bitter: {{bitter}}. Sour {{sour}} lost. Drama stayed.`,
-  `{{bitter}} bitter tags. Channeling stayed on. Off switch missing.`,
+  `Bitter led ({{bitter}}). Long pulls, long faces, long therapy bills.`,
+  `{{bitter}} bitter wins. Your tongue remembers every one. So do we. So does the therapist.`,
+  `Bitter: {{bitter}}. Channeling stayed on, off switch missing. Coincidence with your love life? Unclear.`,
+  `{{bitter}} bitter tags. The cup tasted like regret. The regret tasted like a Tuesday.`,
+  `Bitter won ({{bitter}}). You drank the evidence anyway. That's on you.`,
 ];
 
 const BALANCE_SOUR_DARK = [
-  `Sour won ({{sour}}). Bright. Sharp. Annoying. Accurate.`,
-  `{{sour}} sour notes. Fast pulls add up. So does the lemon face.`,
-  `Sour: {{sour}}. Acid forward. Pride backward.`,
-  `{{sour}} sour wins. Bitter {{bitter}} took notes. Bitter lost.`,
+  `Sour won ({{sour}}). Bright, sharp, screaming — like waking up somewhere you shouldn't have.`,
+  `{{sour}} sour notes. Fast pulls add up. Lemon face, too. And it sticks.`,
+  `Sour: {{sour}}. Acid forward. Pride backward. Tongue filed a cease-and-desist.`,
+  `{{sour}} sour wins. Bitter {{bitter}} lost. The cup's smug. You're not.`,
+  `Sour led ({{sour}}). Every pull a tiny interrogation. Nobody confessed. Nobody left happy.`,
 ];
 
 const BALANCE_WIN_LIGHT = [
@@ -714,31 +750,38 @@ const BALANCE_WIN_LIGHT = [
 ];
 
 const BALANCE_WIN_DARK = [
-  `{{balanced}} balanced. Adult cup. Childish hobby budget. Interesting.`,
-  `{{balanced}} balanced. Either skill or luck. We won't ask which.`,
-  `Balanced: {{balanced}}. Rare. Suspicious. Delicious.`,
-  `{{balanced}} calm cups in a loud hobby. Unsettling competence.`,
+  `{{balanced}} balanced. An adult cup in a hobby full of overgrown toddlers. Suspicious.`,
+  `{{balanced}} balanced. Either skill, luck, or someone else used the machine. We won't press.`,
+  `Balanced: {{balanced}}. Rare. Sexy. Unsettling competence in a sea of denial.`,
+  `{{balanced}} calm cups in a loud hobby. Almost mature. Almost threatening.`,
+  `{{balanced}} balanced pulls. You peaked. Everything from here is downhill and you know it.`,
 ];
 
 const PEAK_NIGHT_DARK = [
-  `{{pct}}% after dark around {{hour}}. Sleep is real. You treated it like a myth.`,
-  `{{pct}}% goblin hours near {{hour}}. Boiler runs hot. You run tired.`,
-  `{{hour}} peak with {{pct}}% night pulls. Circadian rhythm filed a complaint.`,
-  `{{pct}}% late-night near {{hour}}. Morning person cosplay failed.`,
+  `{{pct}}% after dark around {{hour}}. Sleep is real. You treat it like an urban legend.`,
+  `{{pct}}% goblin hours near {{hour}}. The boiler runs hot, your cortisol runs hotter.`,
+  `{{hour}} peak with {{pct}}% night pulls. Circadian rhythm filed for divorce. You contested.`,
+  `{{pct}}% late-night near {{hour}}. Morning person cosplay failed. Night demon confirmed.`,
+  `{{pct}}% after-dark. You're not an owl, you're a caffeine-addled raccoon with a nice setup.`,
+  `{{hour}} peak, {{pct}}% nocturnal. The bags under your eyes have bags. We can see them from here.`,
 ];
 
 const PRESSURE_DARK = [
-  `{{swing}} bar swing. Curve went wild. Prep went quiet.`,
-  `{{swing}} bar chaos. Gauge told the truth. Puck told the rest.`,
-  `{{swing}} bar swing. Needle spiked. Confidence did not.`,
-  `Peak {{swing}} bar. Drama in bar units. We converted it to feelings.`,
+  `{{swing}} bar swing. That needle swung harder than a bad first date.`,
+  `{{swing}} bar chaos. The gauge told the truth. The puck told everything else.`,
+  `{{swing}} bar swing. If prep were sex, the puck left mid-act. Loudly.`,
+  `Peak {{swing}} bar. Drama in bar units. We converted it to therapy hours.`,
+  `{{swing}} bar. The needle had a nervous breakdown on camera. We all saw it.`,
+  `{{swing}} bar swing. Your prep is having a crisis. Your prep is you.`,
 ];
 
 const DIALIN_DARK = [
-  `{{n}} tries on "{{bean}}" before a 4★. Expensive lesson. Cheap beans can't fix that.`,
-  `{{n}} attempts on "{{bean}}". You chased the shot. The shot ran.`,
-  `"{{bean}}" cost {{n}} pulls before decency. Bag remembers. Wallet remembers.`,
-  `{{n}} warm-ups on "{{bean}}". The dial moved. Your pride limped.`,
+  `{{n}} tries on "{{bean}}" before a 4★. Expensive lesson. The bag's ashes are weeping.`,
+  `{{n}} attempts on "{{bean}}". You chased the shot. The shot ran. Classic ending.`,
+  `"{{bean}}" cost {{n}} pulls before decency. Wallet remembers. Tongue forgave. Pride never will.`,
+  `{{n}} warm-ups on "{{bean}}". The dial moved. Pride limped. The bag emptied crying.`,
+  `"{{bean}}" took {{n}} to hit four stars. That's not dialing in, that's a hostage negotiation.`,
+  `{{n}} attempts on "{{bean}}" before 4★. The bean gave consent the tenth time. Reluctantly.`,
 ];
 
 function tierPool(tier: RoastTier, spicy: string[], medium: string[], mild: string[]): string[] {
