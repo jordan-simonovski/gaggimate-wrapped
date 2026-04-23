@@ -24,8 +24,10 @@
   },
   "include": [
     "next-env.d.ts",
+    "src/local-network-access.d.ts",
     "**/*.ts",
     "**/*.tsx",
+    "src/lib/gaggimate-lan/*.js",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"

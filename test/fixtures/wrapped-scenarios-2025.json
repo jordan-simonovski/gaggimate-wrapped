@@ -1,0 +1,3060 @@
+[
+  {
+    "id": "fx-dial-0",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941200,
+    "duration": 8000,
+    "volume": 28,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-0",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-1",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941320,
+    "duration": 8400,
+    "volume": 29,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2.6,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-1",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-2",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941440,
+    "duration": 8800,
+    "volume": 30,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2.7,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-2",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-3",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941560,
+    "duration": 9200,
+    "volume": 31,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2.8,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-3",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-4",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941680,
+    "duration": 9600,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-4",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-5",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941800,
+    "duration": 10000,
+    "volume": 33,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-5",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-6",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748941920,
+    "duration": 10400,
+    "volume": 34,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.1,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-6",
+      "rating": 3,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-dial-7",
+    "profile": "Dial-in victim",
+    "profileId": "dial-1",
+    "timestamp": 1748942040,
+    "duration": 10800,
+    "volume": 35,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-dial-7",
+      "rating": 4,
+      "beanType": "Kenya Nyeri",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-0",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749034800,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-0",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-1",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749035400,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-1",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-2",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749036000,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-2",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-3",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749036600,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-3",
+      "rating": 4,
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-4",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749037200,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-4",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-5",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749037800,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-5",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-6",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749038400,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-6",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-7",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749039000,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-7",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-8",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749039600,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-8",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-9",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749040200,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-9",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-10",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749040800,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-10",
+      "rating": 4,
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-11",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749041400,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-11",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-12",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749042000,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-12",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-un-13",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749042600,
+    "duration": 12000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-un-13",
+      "beanType": "House blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "unknown",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-0",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749133800,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 4.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 1,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-0",
+      "rating": 1,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-1",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749134700,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 5.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-1",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-2",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749135600,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 6.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-2",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-3",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749136500,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 4.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 1,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-3",
+      "rating": 1,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-4",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749137400,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 5.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-4",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-5",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749138300,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 6.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-5",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-6",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749139200,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 4.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 1,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-6",
+      "rating": 1,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-7",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749140100,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 5.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-7",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-8",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749141000,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 6.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-8",
+      "rating": 2,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-bad-9",
+    "profile": "Bad day",
+    "profileId": "bad-1",
+    "timestamp": 1749141900,
+    "duration": 9000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 4.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 1,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-bad-9",
+      "rating": 1,
+      "beanType": "Dark roast blend",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-0",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749197700,
+    "duration": 28000,
+    "volume": 34,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-0",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-1",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749198180,
+    "duration": 28500,
+    "volume": 35,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-1",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-2",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749198660,
+    "duration": 29000,
+    "volume": 36,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-2",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-3",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749199140,
+    "duration": 29500,
+    "volume": 37,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-3",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-4",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749199620,
+    "duration": 30000,
+    "volume": 34,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-4",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-5",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749200100,
+    "duration": 30500,
+    "volume": 35,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-5",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-6",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749200580,
+    "duration": 31000,
+    "volume": 36,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-6",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-7",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749201060,
+    "duration": 31500,
+    "volume": 37,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-7",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-8",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749201540,
+    "duration": 32000,
+    "volume": 34,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-8",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-9",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749202020,
+    "duration": 32500,
+    "volume": 35,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-9",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-10",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749202500,
+    "duration": 33000,
+    "volume": 36,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 5,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-10",
+      "rating": 5,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-good-11",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749202980,
+    "duration": 33500,
+    "volume": 37,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.9,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-good-11",
+      "rating": 4,
+      "beanType": "Ethiopia Guji",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-0",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749549600,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-0",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-1",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749549780,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-1",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-2",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749549960,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-2",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-3",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749550140,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-3",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-4",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749550320,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-4",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-5",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749550500,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-5",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-6",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749550680,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-6",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-7",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749550860,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-7",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-8",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749551040,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-8",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-9",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749551220,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-9",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-10",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749679200,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-10",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-11",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749679560,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-11",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-12",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1749697200,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-12",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-peak-13",
+    "profile": "Lelit preset",
+    "profileId": "lelit-2",
+    "timestamp": 1749697560,
+    "duration": 14000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-peak-13",
+      "rating": 4,
+      "beanType": "Colombia Huila",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-short",
+    "profile": "Turbo",
+    "profileId": "turbo-1",
+    "timestamp": 1749744000,
+    "duration": 2200,
+    "volume": 22,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 1.5,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-short",
+      "rating": 3,
+      "beanType": "Brazil Santos",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-long",
+    "profile": "ONA Coffee",
+    "profileId": "EP8lCKmhrp",
+    "timestamp": 1749745200,
+    "duration": 62000,
+    "volume": 41,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 12.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 2,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-long",
+      "rating": 2,
+      "beanType": "Brazil Santos",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "bitter",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-0",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749884400,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-0",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-1",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749885100,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-1",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-2",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749885800,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-2",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-3",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749886500,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-3",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-4",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749887200,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-4",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-5",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749887900,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-5",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-6",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749888600,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-6",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-sour-7",
+    "profile": "Light roast lab",
+    "profileId": "light-1",
+    "timestamp": 1749889300,
+    "duration": 18000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 3.2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 3,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-sour-7",
+      "rating": 3,
+      "beanType": "Panama Geisha",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "sour",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-unknown-bean",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1750248000,
+    "duration": 15000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": 4,
+    "incomplete": false,
+    "notes": {
+      "id": "fx-unknown-bean",
+      "rating": 4,
+      "beanType": "",
+      "doseIn": "",
+      "doseOut": "",
+      "ratio": "",
+      "grindSetting": "",
+      "balanceTaste": "balanced",
+      "notes": ""
+    },
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  },
+  {
+    "id": "fx-incomplete",
+    "profile": "Default",
+    "profileId": "lQrIZpB3iG",
+    "timestamp": 1750338000,
+    "duration": 5000,
+    "volume": 32,
+    "samples": [
+      {
+        "t": 0,
+        "tt": 93,
+        "ct": 90.5,
+        "tp": 2,
+        "cp": 1,
+        "tf": 0,
+        "fl": 8.2
+      },
+      {
+        "t": 500,
+        "tt": 93,
+        "ct": 89.8,
+        "tp": 2,
+        "cp": 2,
+        "tf": 0,
+        "fl": 10.1
+      }
+    ],
+    "rating": null,
+    "incomplete": true,
+    "notes": null,
+    "loaded": true,
+    "version": 5,
+    "sampleInterval": 500
+  }
+]

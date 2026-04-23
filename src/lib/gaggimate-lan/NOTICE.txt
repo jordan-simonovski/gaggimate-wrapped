@@ -1,0 +1,7 @@
+Binary parsers in this directory are copied from upstream GaggiMate (web UI):
+
+  web/src/pages/ShotHistory/parseBinaryIndex.js
+  web/src/pages/ShotHistory/parseBinaryShot.js
+  https://github.com/jniebuhr/gaggimate
+
+Upstream project license: CC BY-NC-SA 4.0 (see upstream repository).
